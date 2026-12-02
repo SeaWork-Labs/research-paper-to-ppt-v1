@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "自动根据医学论文生成PPTX汇报文件。用户提供文献标题、PMID、DOI或InfoX‑Med文献ID，系统先检索定位论文，获取全文与图表，再按基础研究型汇报大纲生成PPT。适用于快速制作论文汇报。"
+}
